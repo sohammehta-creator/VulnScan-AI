@@ -1,0 +1,5 @@
+{
+  "name": "VulnScan AI",
+  "description": "An MVP for an automated vulnerability assessment and reporting platform, featuring AI-powered analysis and a user-friendly dashboard.",
+  "requestFramePermissions": []
+}
